@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "466798563242",
+    "project_id": "ff-connect-77241",
+    "storage_bucket": "ff-connect-77241.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:466798563242:android:54a1eaebf9de9b23fd25d3",
+        "android_client_info": {
+          "package_name": "com.vconnect.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "466798563242-nqbk2rt2llujtqvokjs0pihrh1779v4g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAao1fJ1xjUTT_NgK3t9_Uk4p9rnH8m23U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "466798563242-nqbk2rt2llujtqvokjs0pihrh1779v4g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
